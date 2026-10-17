@@ -1,4 +1,4 @@
-# MyRepo1 (master)
+# MyRepo1 (merged)
 ## About:
 Practice repo
 ## Author:
